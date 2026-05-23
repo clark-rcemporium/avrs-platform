@@ -1,4 +1,4 @@
 # avrs-platformcd /home/ubuntu/avrs-platform
-git remote add origin YOUR_GITHUB_URL
+git remote add origin git@github.com:clark-rcemporium/avrs-platform.git
 git push -u origin main
 
